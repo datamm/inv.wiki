@@ -1,4 +1,4 @@
-# Main Inventory Page
+# Main
 
 ChromeBooks
 iOS
