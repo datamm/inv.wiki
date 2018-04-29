@@ -1,5 +1,1 @@
-# Main
-
-ChromeBooks
-iOS
-PCs
+Chromebook
